@@ -1,4 +1,5 @@
 import './App.css'
+import ListItem from './ListItem.jsx'
 
 function App() {
 
@@ -14,11 +15,7 @@ function App() {
 
       <div className="tasks">
         <h2>Tasks:</h2>
-        <ul>
-          <li>Task 1 <button>delete</button> <button>edit</button></li>
-          <li>Task 2 <button>delete</button> <button>edit</button></li>
-          <li>Task 3 <button>delete</button> <button>edit</button></li>
-        </ul>
+        <ListItem />
       </div>
 
       <div className="buttonBox">
