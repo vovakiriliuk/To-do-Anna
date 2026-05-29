@@ -13,8 +13,9 @@ function App() {
         </div>
       </div>
 
+      <h2>Tasks:</h2>
+
       <div className="tasks">
-        <h2>Tasks:</h2>
         <ListItem />
       </div>
 
